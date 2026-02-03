@@ -1,0 +1,7 @@
+{
+  "name": "The Perfume HQ",
+  "description": "Premium hybrid ecommerce store for original perfumes in Algiers, featuring AI sales assistance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
